@@ -10,7 +10,13 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+      The two figures I picked are to represent Biological data.
+
+      "Bad" Visualization from Zhou and Xia., 2018 (https://doi.org/10.1093/nar/gky510), Fig. 2B. Which shows a 3D network of transcriptomic, proteomic and transcription factor interaction.
+      I acknowledge it is difficult to represent complex multi-omics data. My main criticism is at this level of noise, the figure does not communicate anything relevant other than the fact that there are associations / networks between different molecular regulators. There is no indication of significance or a legend for the association unless one reads the text to find out any thresholds set.
+
+      "Good" Visualization from Shintani et al., 2024 (https://doi.org/10.3389/fpls.2024.1343787), Fig. 3
+      This is also a complex data set, but without as many data subsets. Using two sets of bar graphs to form an Upset plot parallely compares "features" of a data set to answer the question if gene expression has changed after a stress treatment, and which are shared misregulated genes in different treatment categories.
 
 
 
@@ -21,7 +27,7 @@
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
+      Omit 3D visualization altogether, but if necessary to make 3D then provide clear axis and indicate what the planes mean. Associations can be clustered maybe more clearly like a PCA plot. Provide easy to interpret scale and to show what the dimensions mean for the data. 
 
 
 
